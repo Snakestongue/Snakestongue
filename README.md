@@ -43,7 +43,7 @@ A study tool designed to make AP World History preparation more interactive and 
 | **Development Tools** | Git, GitHub, VS Code, |
 | **FRC** | WPILib, Elastic, Pathplanner, Choreo, Command Based Programming |
 
-## 📈 GitHub Statistics
+## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Snakestongue&show_icons=true&hide_border=true&theme=default)
 
